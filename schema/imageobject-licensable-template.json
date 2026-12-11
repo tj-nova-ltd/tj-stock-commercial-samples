@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.t-j.site/photo/cmp_loto_isolator_tags__4x5__2K#image",
+      "url": "https://www.t-j.site/photo/cmp_loto_isolator_tags__4x5__2K",
+      "contentUrl": "https://img.t-j.site/preview/cmp_loto_isolator_tags__4x5__2K.webp",
+      "thumbnailUrl": "https://img.t-j.site/thumb/cmp_loto_isolator_tags__4x5__2K.webp",
+      "name": "Lockout padlock on electrical safety switch with blank tag",
+      "description": "Lockout padlock on electrical safety switch with blank tag. Built for EHS training decks, toolbox talks, and workplace safety signage.",
+      "caption": "Lockout padlock on electrical safety switch with blank tag",
+      "width": 1128,
+      "height": 1400,
+      "encodingFormat": "image/webp",
+      "representativeOfPage": true,
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "name": "Safety Signage & Compliance",
+        "url": "https://www.t-j.site/collection/compliance"
+      },
+      "license": "https://www.t-j.site/license",
+      "acquireLicensePage": "https://www.t-j.site/pricing",
+      "creditText": "TJ Stock (t-j.site)",
+      "copyrightNotice": "© 2026 TJ NOVA LTD",
+      "keywords": "lockout, tagout, loto, electrical safety, isolator switch, compliance, ehs, zero model release",
+      "creator": {
+        "@type": "Organization",
+        "name": "TJ NOVA LTD",
+        "url": "https://www.t-j.site/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.t-j.site/" },
+        { "@type": "ListItem", "position": 2, "name": "EHS & Industrial Safety", "item": "https://www.t-j.site/collections/ehs-industrial-safety-stock-photos" },
+        { "@type": "ListItem", "position": 3, "name": "Lockout padlock on electrical safety switch", "item": "https://www.t-j.site/photo/cmp_loto_isolator_tags__4x5__2K" }
+      ]
+    }
+  ]
+}
